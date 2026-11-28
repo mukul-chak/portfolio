@@ -66,7 +66,7 @@ export default function DisplayControls() {
           <Current />
         </button>
         {open && (
-          <div className="absolute bottom-full right-0 mb-2 grid grid-cols-[auto_auto] items-center gap-x-4 gap-y-2 rounded-2xl bg-background py-2 pl-4 pr-2 shadow-regular-md inset-ring-1 inset-ring-stroke-soft-200">
+          <div className="absolute bottom-full right-0 mb-2 grid grid-cols-[auto_auto] items-center gap-x-4 gap-y-2 rounded-[2px] bg-background py-2 pl-4 pr-2 shadow-regular-md inset-ring-1 inset-ring-stroke-soft-200">
             <span className="text-[15px] text-text-sub-600">{copy.display.view}</span>
             <div className="justify-self-end">
               <ViewToggle />
