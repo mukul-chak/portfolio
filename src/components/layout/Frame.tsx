@@ -1,7 +1,7 @@
 import { type ReactNode } from "react";
 import ScrollFade from "@/components/layout/ScrollFade";
 import TopScrim from "@/components/layout/TopScrim";
-import ThemeToggle from "@/components/ui/ThemeToggle";
+import DisplayControls from "@/components/ui/DisplayControls";
 
 /**
  * Page frame: a centered max-width container. The rules are no longer drawn
@@ -66,7 +66,7 @@ export default function Frame({ children }: { children: ReactNode }) {
           Each override is a closed range, so the plain right-6 is what
           applies from 1392 up — open-ended variants left the order of the
           xl and arbitrary breakpoints to Tailwind's sort, and xl won.
-          Mobile keeps its 24px horizontal bar. */}
+          Mobile has a single button there instead (DisplayControls). */}
       <div
         className="fixed bottom-6 right-6 z-20 md:max-xl:right-12 xl:max-[1391px]:right-[calc((100%-1240px)/2+16px)]"
         style={{
@@ -74,7 +74,7 @@ export default function Frame({ children }: { children: ReactNode }) {
           marginRight: "env(safe-area-inset-right, 0px)",
         }}
       >
-        <ThemeToggle />
+        <DisplayControls />
       </div>
       {children}
     </div>

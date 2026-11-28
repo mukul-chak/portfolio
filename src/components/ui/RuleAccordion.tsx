@@ -55,6 +55,7 @@ export default function RuleAccordion({
   anchorId,
   defaultOpen = true,
   sharesRuleAbove = false,
+  aside,
   children,
 }: {
   title: string;
@@ -69,6 +70,9 @@ export default function RuleAccordion({
    * against each other.
    */
   sharesRuleAbove?: boolean;
+  /** Shown on the bar beside the chevron while the section is open. A
+   *  sibling laid over the bar, not inside it: a link can't sit in a button. */
+  aside?: ReactNode;
   children: ReactNode;
 }) {
   const [open, setOpen] = useState(defaultOpen);
@@ -168,6 +172,7 @@ export default function RuleAccordion({
         <AccordionRule id={anchorId} className={anchorId ? "scroll-mt-[61px]" : ""} />
       )}
 
+      <div className="relative">
       <button
         data-accordion-bar
         {...(sharesRuleAbove && anchorId ? { id: anchorId } : {})}
@@ -224,6 +229,18 @@ export default function RuleAccordion({
           </span>
         </div>
       </button>
+      {aside && (
+        // mr-6: clear of the 16px chevron, 8px between them.
+        <div className="pointer-events-none absolute inset-0 mx-auto flex max-w-column items-center justify-end px-4">
+          <div
+            className={`mr-6 transition-[opacity,visibility] ease-[var(--ease-out)] ${open ? "pointer-events-auto" : "invisible"}`}
+            style={{ opacity: open ? 1 : 0, transitionDuration: `${DURATION_MS}ms` }}
+          >
+            {aside}
+          </div>
+        </div>
+      )}
+      </div>
 
       <AccordionRule />
 

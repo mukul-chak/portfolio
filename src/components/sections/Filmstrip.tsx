@@ -15,7 +15,7 @@ const CARD_MEDIA = "aspect-[1.6] w-full rounded-[4px] bg-card object-cover max-s
  * it is on screen, so a page of carousels isn't decoding every clip at
  * once; under reduced motion it never plays and shows its first frame.
  */
-function CardVideo({ src }: { src: string }) {
+export function CardVideo({ src, className = CARD_MEDIA }: { src: string; className?: string }) {
   const ref = useRef<HTMLVideoElement>(null);
   const reducedMotion = useReducedMotion();
 
@@ -45,7 +45,7 @@ function CardVideo({ src }: { src: string }) {
       loop
       playsInline
       preload="metadata"
-      className={CARD_MEDIA}
+      className={className}
     />
   );
 }

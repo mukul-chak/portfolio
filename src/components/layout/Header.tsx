@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect, useRef } from "react";
+import { useRouter } from "next/navigation";
 import LocationTime from "@/components/ui/LocationTime";
 import { useReducedMotion } from "@/lib/useReducedMotion";
 import { phase } from "@/lib/phase";
@@ -25,13 +26,18 @@ const LEAVE_MS = 200;
 // moment the body name clears the nav bar (clearedNav) to the end of the
 // run, squared so it resolves late rather than reading as arrived early.
 
-export default function Header({ tz }: { tz?: string }) {
-  const [handoff, setHandoff] = useState<NameHandoff>({
-    progress: 0,
-    clearedNav: 1,
-    enteredNav: 1,
-    room: true,
-  });
+/**
+ * `settled`: shown fully typed from the start, for a page with no body name
+ * to hand off from (the grid). The name then links home rather than to the
+ * top.
+ */
+export default function Header({ tz, settled = false }: { tz?: string; settled?: boolean }) {
+  const router = useRouter();
+  const [handoff, setHandoff] = useState<NameHandoff>(
+    settled
+      ? { progress: 1, clearedNav: 0, enteredNav: 0, room: true }
+      : { progress: 0, clearedNav: 1, enteredNav: 1, room: true },
+  );
   // When the page stops having room for the run while the header is
   // showing (a section shut beneath it), the handoff drops straight to 0.
   // Rather than snap away, the header holds its last frame and fades out
@@ -196,10 +202,11 @@ export default function Header({ tz }: { tz?: string }) {
                   motion), and the hash is cleared so a reload starts at the
                   top too. */}
               <a
-                href="#"
-                aria-label={fill(copy.a11y.nameLink, { name: FULL_NAME })}
+                href={settled ? "/" : "#"}
+                aria-label={settled ? FULL_NAME : fill(copy.a11y.nameLink, { name: FULL_NAME })}
                 onClick={(e) => {
                   e.preventDefault();
+                  if (settled) return router.push("/");
                   window.scrollTo({ top: 0 });
                   history.replaceState(null, "", location.pathname + location.search);
                 }}
