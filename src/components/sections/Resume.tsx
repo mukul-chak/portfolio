@@ -112,14 +112,15 @@ function EntryRow({
   return (
     // Optically 16px above and below: rule to the company's cap height,
     // and the title's baseline to the next rule. The row's line box is the
-    // years' 24px (the name, leading-none, sits on its baseline 3px down)
+    // years' 24px (the name sits on its baseline 3px down; its 1.5 leading,
+    // for names that wrap, is trimmed back to that box by -2px/-1px margins)
     // and the caps start 5.4px into it, so 10.5px of margin lands them at
     // 15.9; the title's baseline sits 7px above its line box's bottom, so
     // 9px of padding puts 16 under it. Descenders hang into that space.
     <Rail className="pb-[9px]" elevateRule>
       <div className="mx-[-16px] rule-t" />
       <div className="mt-[10.5px] flex items-baseline justify-between gap-4">
-        <h3 className="min-w-0 text-[17px] sm:text-[18px] font-medium leading-none text-text-strong-950">
+        <h3 className="min-w-0 text-[17px] sm:text-[18px] -mt-[2px] -mb-[1px] font-medium leading-[1.5] text-text-strong-950">
           <InlineLink
             href={href}
             external
