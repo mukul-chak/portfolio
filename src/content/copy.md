@@ -105,7 +105,7 @@ Mukul is a product designer with a natural bent towards craft and systems. Over 
 
 <!-- The summary opens the section on the site and the resume. -->
 
-Three themes define my experience: shipping software, cohering product and brand systems, and building teams centered on an ethos of craft and ownership.
+His experience is defined by three themes: accruing influence through execution, unifying product and brand systems, and building teams centered on an ethos of craft and ownership.
 
 <!--
 Each role's heading is its organisation's key in Organisations, which
@@ -165,7 +165,7 @@ Designed for clinicians tracking opioid diversion. I led UX for HealthSight Dive
 # Teaching
 - Title: Teaching
 
-Alongside the work, I teach: guest lectures and critiques in communication and graphic design at MassArt and Boston University, and as an adjunct professor at RISD.
+Teaching has been integral to Mukul’s design practice, and over the years, he has taught or lectured in the design programs at RISD, Boston University, MassArt, and MIT.
 
 <!-- Newest and ongoing first. Headings are Organisations keys. -->
 
