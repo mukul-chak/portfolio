@@ -70,7 +70,7 @@ export function Teaching() {
   return (
     <div className="relative">
       <Rail className="pt-8 pb-10" elevateRule>
-        <p className={ENTRY_TEXT}>{copy.teaching.summary}</p>
+        <p className={`${ENTRY_TEXT} md:pr-6`}>{copy.teaching.summary}</p>
       </Rail>
       {copy.teaching.entries.map((entry) => (
         <EntryRow
