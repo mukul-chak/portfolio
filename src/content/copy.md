@@ -42,6 +42,7 @@ Mukul is a product designer with a natural bent towards craft and systems. Over 
 
 # Work
 - Title: Work
+- View all: View all
 
 <!-- Each entry's heading is its slug: it names the media folder in
      public/work/. Image count follows the number of captions until real
@@ -279,6 +280,11 @@ A site line shows under the preview.
 - Sent body: Thanks. I’ll be in touch at {email}
 - Send failed: Your message couldn’t be sent. Email me at {email} instead.
 
+# Display settings
+<!-- The phone's popover for view and theme. -->
+- View: View
+- Theme: Theme
+
 # About drawer
 - Title: About
 
@@ -290,6 +296,9 @@ A site line shows under the preview.
 - Theme system: System
 - Theme light: Light
 - Theme dark: Dark
+- View list: List view
+- View grid: Grid view
+- Display settings: Display settings
 - Close drawer: Close {title}
 - Name link: {name}, back to top
 - Image dots: Images

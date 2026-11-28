@@ -88,6 +88,7 @@ function build() {
   const workNode = root.child("Work");
   const work = {
     title: workNode.field("Title"),
+    viewAll: workNode.field("View all"),
     projects: workNode.children().map(
       (p): Project => ({
         slug: p.node.name,
@@ -184,6 +185,9 @@ function build() {
     sendFailed: formNode.field("Send failed"),
   };
 
+  const displayNode = root.child("Display settings");
+  const display = { view: displayNode.field("View"), theme: displayNode.field("Theme") };
+
   const about = { title: root.child("About drawer").field("Title") };
 
   const notices = { emailCopied: root.child("Notices").field("Email copied") };
@@ -193,6 +197,9 @@ function build() {
     themeSystem: a11yNode.field("Theme system"),
     themeLight: a11yNode.field("Theme light"),
     themeDark: a11yNode.field("Theme dark"),
+    viewList: a11yNode.field("View list"),
+    viewGrid: a11yNode.field("View grid"),
+    displaySettings: a11yNode.field("Display settings"),
     closeDrawer: a11yNode.field("Close drawer"),
     nameLink: a11yNode.field("Name link"),
     imageDots: a11yNode.field("Image dots"),
@@ -214,6 +221,7 @@ function build() {
     footer,
     orgs,
     contactForm,
+    display,
     about,
     notices,
     a11y,

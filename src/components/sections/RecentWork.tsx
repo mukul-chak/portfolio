@@ -7,6 +7,9 @@ import RuleAccordion, { AccordionRule } from "@/components/ui/RuleAccordion";
 import Resume, { Teaching } from "@/components/sections/Resume";
 import CopyEmailButton from "@/components/ui/CopyEmailButton";
 import * as Button from "@/components/ui/Button";
+import Link from "next/link";
+import Kbd from "@/components/ui/Kbd";
+import { GRID_PATH } from "@/lib/routes";
 import { copy, type Project } from "@/content/copy";
 
 /**
@@ -28,7 +31,23 @@ export default function RecentWork() {
         <div className="h-[120px]" />
       </Rail>
 
-      <RuleAccordion title={copy.work.title} anchorId="work" defaultOpen={false}>
+      <RuleAccordion
+        title={copy.work.title}
+        anchorId="work"
+        defaultOpen={false}
+        aside={
+          <Link
+            href={GRID_PATH}
+            className="rounded-sm text-[16px] leading-6 text-text-sub-600 transition-colors hover:text-text-strong-950 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-text-strong-950"
+          >
+            {copy.work.viewAll}
+            <span className="hidden md:pointer-fine:inline">
+              {" "}
+              <Kbd>G</Kbd>
+            </span>
+          </Link>
+        }
+      >
         {/* Each project's title block sits optically 24px from the line
             above and the divider below: line to the title's cap height, and
             the year · type baseline to the divider. The title's caps start
