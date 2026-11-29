@@ -89,6 +89,8 @@ function build() {
   const work = {
     title: workNode.field("Title"),
     viewAll: workNode.field("View all"),
+    gridThree: workNode.field("Grid three"),
+    gridTwo: workNode.field("Grid two"),
     projects: workNode.children().map(
       (p): Project => ({
         slug: p.node.name,
@@ -200,6 +202,7 @@ function build() {
     viewList: a11yNode.field("View list"),
     viewGrid: a11yNode.field("View grid"),
     displaySettings: a11yNode.field("Display settings"),
+    gridColumns: a11yNode.field("Grid columns"),
     closeDrawer: a11yNode.field("Close drawer"),
     nameLink: a11yNode.field("Name link"),
     imageDots: a11yNode.field("Image dots"),
