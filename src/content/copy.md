@@ -60,16 +60,18 @@ Mukul is a product designer with a natural bent towards craft and systems. Over 
 5. Cora AI finds the near miss and shows the difference
 6. Every post to the AMS, on the record
 
-## cash-application
-- Title: Ascend Cash Application
-- Year: 2024
-- Type: Product Design
+## saag
+- Title: South Asian Avant-Garde (SAAG)
+- Year: 2022–2023
+- Type: Motion & Art Direction
 
-1. Caption for image 1 — replace with real copy.
-2. Caption for image 2 — replace with real copy.
-3. Caption for image 3 — replace with real copy.
-4. Caption for image 4 — replace with real copy.
-5. Caption for image 5 — replace with real copy.
+1. The SAAG wordmark, drawn for each South Asian script
+2. The cover: the issue’s cities and themes resolving into its title
+3. Consulted on the site: every piece listed with its section’s motif
+4. Eight cities on a grid give the letterforms their shape
+5. Built on that grid, the face stretches to any height
+6. Each section of the site opens on its motif and its art
+7. A launch film for the anthology in twelve languages
 
 ## gohan
 - Title: Fidelity Gohan
