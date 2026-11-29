@@ -43,6 +43,8 @@ Mukul is a product designer with a natural bent towards craft and systems. Over 
 # Work
 - Title: Work
 - View all: View all
+- Grid three: 3 across
+- Grid two: 2 across
 
 <!-- Each entry's heading is its slug: it names the media folder in
      public/work/. Image count follows the number of captions until real
@@ -302,6 +304,7 @@ A site line shows under the preview.
 - View list: List view
 - View grid: Grid view
 - Display settings: Display settings
+- Grid columns: Columns
 - Close drawer: Close {title}
 - Name link: {name}, back to top
 - Image dots: Images
