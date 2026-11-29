@@ -65,13 +65,14 @@ Mukul is a product designer with a natural bent towards craft and systems. Over 
 - Year: 2022–2023
 - Type: Motion & Art Direction
 
-1. The SAAG wordmark, drawn for each South Asian script
-2. The cover: the issue’s cities and themes resolving into its title
-3. Consulted on the site: every piece listed with its section’s motif
-4. Eight cities on a grid give the letterforms their shape
-5. Built on that grid, the face stretches to any height
-6. Each section of the site opens on its motif and its art
-7. A launch film for the anthology in twelve languages
+1. Disaster Timeline, the second volume of a dissident literary anthology
+2. The SAAG wordmark, drawn for each South Asian script
+3. Each section of the site opens on its motif and its art
+4. The cover: the issue’s cities and themes resolving into its title
+5. Consulted on the site: every piece listed with its section’s motif
+6. Eight cities on a grid give the letterforms their shape
+7. Built on that grid, the face stretches to any height
+8. A launch film for the anthology in twelve languages
 
 ## gohan
 - Title: Fidelity Gohan

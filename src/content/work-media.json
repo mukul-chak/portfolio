@@ -83,45 +83,51 @@
   ],
   "saag": [
     {
-      "src": "/work/saag/01.mp4",
-      "kind": "video",
-      "source": "01_Wordmark_Scripts.mp4",
-      "hash": "03e018f50554c0679f9be2e6731c8963fe1836bc8eb78abc41392269fcfc44b0"
+      "src": "/work/saag/01.webp",
+      "kind": "image",
+      "source": "01_Cover.png",
+      "hash": "ddedf31b28de3990ea0fec7229ffea03e284c5c2db8170c955cc3389653b57c7"
     },
     {
       "src": "/work/saag/02.mp4",
       "kind": "video",
-      "source": "02_Cover_Loop.mp4",
-      "hash": "a9532ba3fef14b397eb4127a2d7052d77506a2c2566f84ee616749a42906e3b4"
+      "source": "02_Wordmark_Scripts.mp4",
+      "hash": "03e018f50554c0679f9be2e6731c8963fe1836bc8eb78abc41392269fcfc44b0"
     },
     {
       "src": "/work/saag/03.webp",
       "kind": "image",
-      "source": "03_Website_Timeline.png",
-      "hash": "ffc53a31ae537dc84563b88459a5385d7568adae4003ac57dc4bfe53a39a9844"
+      "source": "03_Website_Books_Arts.png",
+      "hash": "53abc90cb09376b3227d20a0c0e3be5fa1bd3110ccc870288c87203d5dfe6a5f"
     },
     {
       "src": "/work/saag/04.mp4",
       "kind": "video",
-      "source": "04_Letterforms_Loop.mp4",
-      "hash": "8f3954a1b16414eb38d87a761bcc99b568e2cacba2f3dcf7a8e2bb648ac7d743"
+      "source": "04_Cover_Loop.mp4",
+      "hash": "a9532ba3fef14b397eb4127a2d7052d77506a2c2566f84ee616749a42906e3b4"
     },
     {
-      "src": "/work/saag/05.mp4",
-      "kind": "video",
-      "source": "05_Letter_Detail_Scaling.mp4",
-      "hash": "43181241cf29d938ad69f5021d024a0e0fbee9fe2180d86a73e0f8a84133baea"
-    },
-    {
-      "src": "/work/saag/06.webp",
+      "src": "/work/saag/05.webp",
       "kind": "image",
-      "source": "06_Website_Books_Arts.png",
-      "hash": "53abc90cb09376b3227d20a0c0e3be5fa1bd3110ccc870288c87203d5dfe6a5f"
+      "source": "05_Website_Timeline.png",
+      "hash": "2bbf26f4cb2dc875df6159945196ecfcb24b5a6ba17769d2f0e540b1f561b48d"
+    },
+    {
+      "src": "/work/saag/06.mp4",
+      "kind": "video",
+      "source": "06_Letterforms_Loop.mp4",
+      "hash": "8f3954a1b16414eb38d87a761bcc99b568e2cacba2f3dcf7a8e2bb648ac7d743"
     },
     {
       "src": "/work/saag/07.mp4",
       "kind": "video",
-      "source": "07_Multilingual_Launch.mp4",
+      "source": "07_Letter_Detail_Scaling.mp4",
+      "hash": "43181241cf29d938ad69f5021d024a0e0fbee9fe2180d86a73e0f8a84133baea"
+    },
+    {
+      "src": "/work/saag/08.mp4",
+      "kind": "video",
+      "source": "08_Multilingual_Launch.mp4",
       "hash": "5dececa53f9668367762aa42ba19e942f1cfdc4f06eb88ab25691f58af2ee1ad"
     }
   ]
