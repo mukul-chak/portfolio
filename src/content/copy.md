@@ -171,7 +171,7 @@ Designed for clinicians tracking opioid diversion. I led UX for HealthSight Dive
 # Teaching
 - Title: Teaching
 
-Teaching has been integral to Mukul’s design practice, and over the years, he has taught or lectured in the design programs at RISD, Boston University, MassArt, and MIT.
+Teaching has been integral to Mukul’s design practice. Over the years, he has lectured at RISD, Boston University, MassArt, and MIT, and finds it essential to remain critical of one’s priors.
 
 <!-- Newest and ongoing first. Headings are Organisations keys. -->
 
