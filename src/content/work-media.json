@@ -3,8 +3,8 @@
     {
       "src": "/work/direct-bill-automation/01.webp",
       "kind": "image",
-      "source": "01_Hero_Outlined_B.png",
-      "hash": "174e6974317ab13c19a3a202d9c85eff9156c13ce6076a258095d98e6094414f"
+      "source": "01_Cover.png",
+      "hash": "1528dbfb3b2db5e2af3fde97a350fde05d2a72f5476fb8bed596f5ada1585361"
     },
     {
       "src": "/work/direct-bill-automation/02.mp4",
@@ -42,7 +42,7 @@
       "src": "/work/gohan/01.webp",
       "kind": "image",
       "source": "01_Cover.png",
-      "hash": "6d46e1a4eb61dd9f97db3500d9d2414a1d3322da1f672cfc942535a83489d446"
+      "hash": "29e34e9dd9376eca30ffc5b45181c2839157c95123d2991dfd67338e5390750e"
     },
     {
       "src": "/work/gohan/02.mp4",
@@ -86,7 +86,7 @@
       "src": "/work/mosaic/01.webp",
       "kind": "image",
       "source": "01_Cover.png",
-      "hash": "35649b679e79712320baf4c84533cc4e795bc1c76636f03331250d3dbd279f5b"
+      "hash": "05525c4e3ab420ac135831d9140054dd5114a6e5b1264e3c91b4c4ac8ce1e0bf"
     },
     {
       "src": "/work/mosaic/02.mp4",
@@ -142,7 +142,7 @@
       "src": "/work/saag/01.webp",
       "kind": "image",
       "source": "01_Cover.png",
-      "hash": "70f5504c06a6204a43e4bf2b84b3af7063477b0060e61d6d0471beac31fac42f"
+      "hash": "2c3f463b032b416b5c4088fa07d637dae2b3817ecb43a343979360ce9d7d644d"
     },
     {
       "src": "/work/saag/02.mp4",
