@@ -81,6 +81,62 @@
       "hash": "f4c0df43bf53111d4e7c694a1f1fe50ae7e86e7573f5b061113a88f3f9b88e9f"
     }
   ],
+  "mosaic": [
+    {
+      "src": "/work/mosaic/01.webp",
+      "kind": "image",
+      "source": "01_Cover.png",
+      "hash": "35649b679e79712320baf4c84533cc4e795bc1c76636f03331250d3dbd279f5b"
+    },
+    {
+      "src": "/work/mosaic/02.mp4",
+      "kind": "video",
+      "source": "02_Income_Adds_Up.mp4",
+      "hash": "4e40b5807302244b0fa1f234a17f8a465dee32677a0e58d83fbce2910ef73424"
+    },
+    {
+      "src": "/work/mosaic/03.webp",
+      "kind": "image",
+      "source": "03_Household.png",
+      "hash": "383f52575cf1ab25633e8893742e7fdf57f5ef6a7c7b496f797a356d7d086f17"
+    },
+    {
+      "src": "/work/mosaic/04.mp4",
+      "kind": "video",
+      "source": "04_Income_Passport.mp4",
+      "hash": "081235249d4a0d156e18fb5d0305942203a7dd640d46655950a1bca243e9188c"
+    },
+    {
+      "src": "/work/mosaic/05.webp",
+      "kind": "image",
+      "source": "05_Detail.png",
+      "hash": "78a9033c03d1778aedbccfd46f8262b9d4fa58fe08e71742e9cb88ed06d6c9bc"
+    },
+    {
+      "src": "/work/mosaic/06.webp",
+      "kind": "image",
+      "source": "06_Passport.png",
+      "hash": "f7a83977761d972679890ed7861195aa7d3dcefe55d631426f1d1692a4759783"
+    },
+    {
+      "src": "/work/mosaic/07.mp4",
+      "kind": "video",
+      "source": "07_Contributions.mp4",
+      "hash": "2a949e698f0194a7bd8e4ebf5811acdcec3e8b77640e5e40992a4168d7d88542"
+    },
+    {
+      "src": "/work/mosaic/08.webp",
+      "kind": "image",
+      "source": "08_Boosters.png",
+      "hash": "6515469efaade690b116f5aa094654230e6d37ea168e5b4236db68fb35760e00"
+    },
+    {
+      "src": "/work/mosaic/09.mp4",
+      "kind": "video",
+      "source": "09_First_Investment.mp4",
+      "hash": "fdf601d0cb8e33b095da36c78e407105cfcafeebdf2845a975cad8b4b18a0603"
+    }
+  ],
   "saag": [
     {
       "src": "/work/saag/01.webp",

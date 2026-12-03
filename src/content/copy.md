@@ -89,17 +89,20 @@ Mukul is a product designer with a natural bent towards craft and systems. Over 
 6. Send a birthday gift without leaving iMessage
 7. Every payment shows the network, the fee and what’s left
 
-## project-four
-- Title: Ascend Project Four
-- Year: 2025
-- Type: Motion
+## mosaic
+- Title: Fidelity Mosaic
+- Year: 2022
+- Type: Product Design
 
-1. Caption for image 1 — replace with real copy.
-2. Caption for image 2 — replace with real copy.
-3. Caption for image 3 — replace with real copy.
-4. Caption for image 4 — replace with real copy.
-5. Caption for image 5 — replace with real copy.
-6. Caption for image 6 — replace with real copy.
+1. Money tools for independent workers, explored at Fidelity Labs
+2. Every payout lands in one running total, as it arrives
+3. Two incomes in one view, and how much steadier they are together
+4. Verified proof of income in minutes, sent straight to a lender
+5. A Passport, a raised cap, a matched week and a shared stream
+6. A certified Passport, with every source behind the number
+7. Raise a savings cap from the lock screen as a payout lands
+8. Paid work that fits the free hours in her week
+9. Three questions to a first portfolio, matched to her risk
 
 # Experience
 - Title: Experience
