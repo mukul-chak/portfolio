@@ -800,6 +800,9 @@
 @theme {
   --color-background: var(--color-bg-white-0);
   --color-rule: var(--color-stroke-soft-200);
+  /* Focus ring: slate-500 in both themes, the one neutral that clears 3:1
+     on white (4.5:1) and on the dark background (4.2:1). */
+  --color-focus: var(--color-neutral-500);
   --color-card: var(--color-bg-weak-50);
   /* Dates and project types: one step softer than the copy beside them.
      faded-base (slate-500) in light, 4.49:1 on white. Remapped in dark
@@ -902,12 +905,12 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-/* Every focus ring in the site's neutral, flipping with the theme, rather
-   than the browser's own colour. In the base layer, so a component's own
+/* Every focus ring on the site: a 1px mid-grey line, 2px out, rather than
+   the browser's own. In the base layer, so a component's own
    focus-visible utilities still win. */
 @layer base {
   :focus-visible {
-    outline: 2px solid var(--color-text-strong-950);
+    outline: 1px solid var(--color-focus);
     outline-offset: 2px;
   }
 }

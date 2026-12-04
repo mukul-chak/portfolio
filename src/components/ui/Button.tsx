@@ -12,7 +12,6 @@ const buttonVariants = tv({
     // Press feedback (Feedback purpose, tens/day frequency → kept subtle):
     // scale(0.97) rather than a visible jump.
     "active:scale-[0.97]",
-    "outline-none focus-visible:shadow-[var(--shadow-button-important-focus)]",
     "disabled:pointer-events-none disabled:opacity-50",
   ],
   variants: {

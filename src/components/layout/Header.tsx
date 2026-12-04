@@ -210,7 +210,7 @@ export default function Header({ tz, settled = false }: { tz?: string; settled?:
                   window.scrollTo({ top: 0 });
                   history.replaceState(null, "", location.pathname + location.search);
                 }}
-                className="pointer-events-auto inline-block whitespace-nowrap rounded-sm text-[18px] font-medium focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-text-strong-950"
+                className="pointer-events-auto inline-block whitespace-nowrap rounded-sm text-[18px] font-medium"
               >
                 {/* The caret hangs off a zero-width, zero-height
                     inline-block at the name's text origin, on its baseline:

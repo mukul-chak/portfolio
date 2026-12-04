@@ -138,7 +138,7 @@ Principal from 2023. SAAG's start years per volume are still unknown.
 - Title: Head of Design
 - Dates: 2024–Present
 
-Designed the products Ascend sells. As one of the first design hires, I shaped Direct Bill Automation, Payables, and Cash Application, now the main drivers of customer acquisition, and led the rebrand so product and brand speak with one voice.
+Designed the products Ascend sells. As the first full-time design hire, I shaped Direct Bill Automation, Payables, and Cash Application, now the main drivers of customer acquisition, and led the rebrand so product and brand speak with one voice.
 
 Made quality systemic. I put the design system into code, built AI tooling to audit UX and copy, and brought design in before specs are written, cutting complex builds from weeks to one or two.
 
@@ -158,11 +158,11 @@ Grew with the magazine from its early issues. I joined as motion graphics design
 - Title on site: Principal Product Designer
 - Dates: 2021–2024
 
-Took Calico from zero to launch. I led product design for this Fidelity Labs startup, building account-aggregation infrastructure for crypto: one API connecting exchanges, wallets and banks for teams building consumer and institutional products.
+Took Mosaic from research to launch. Led design of a personal finance product for independent workers, which moved into Fidelity’s Personal Investing unit and reached 30,000+ users.
 
-Designed every surface people touch. I shaped Calico’s API docs, the end-user account connection flow, and an integrations hub where people manage the web3 apps linked to their accounts.
+Designed the connective layer for crypto. Led design of Calico’s integration platform, connecting the major exchanges, wallets, and DeFi protocols for teams building financial products.
 
-Brought AI into retail investing. I led design of an AI copilot for planning and advice inside Fidelity’s retail trading platform, which serves 30 million+ customers.
+Grew from designer to design manager. Promoted to Principal and reporting to Calico’s CEO, I built its UI system, led research with design partners, and managed a designer.
 
 ## bd
 - Organisation: Becton Dickinson (BD)

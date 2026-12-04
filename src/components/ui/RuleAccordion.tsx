@@ -180,7 +180,7 @@ export default function RuleAccordion({
         onClick={() => setSection(!openRef.current)}
         aria-expanded={open}
         aria-controls={contentId}
-        className={`group relative block w-full cursor-pointer text-left ${
+        className={`group relative block w-full cursor-pointer text-left focus-visible:-outline-offset-1 ${
           sharesRuleAbove && anchorId ? "scroll-mt-[61px]" : ""
         }`}
       >
