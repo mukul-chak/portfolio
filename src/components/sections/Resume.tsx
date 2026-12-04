@@ -12,7 +12,7 @@ import { copy, siteDates, type OrgKey } from "@/content/copy";
 // the hover darkening and the focus ring, as it does in the bio.
 const TITLE_LINK = "text-text-strong-950";
 
-const ENTRY_TEXT = "text-[17px] sm:text-[18px] leading-[1.5] text-text-sub-600";
+const ENTRY_TEXT = "text-[18px] leading-[1.5] text-text-sub-600";
 
 /**
  * The Experience section's content: a resume, set in the page's own
@@ -76,6 +76,7 @@ export function Teaching() {
         <EntryRow
           key={entry.org}
           org={entry.org}
+          mobileOrg={entry.mobileOrg}
           href={entry.href}
           id={entry.id}
           dates={siteDates(entry.dates)}
@@ -94,6 +95,7 @@ export function Teaching() {
  */
 function EntryRow({
   org,
+  mobileOrg,
   href,
   id,
   dates,
@@ -102,6 +104,7 @@ function EntryRow({
   preview,
 }: {
   org: string;
+  mobileOrg?: string;
   href: string;
   id: OrgKey;
   dates: string;
@@ -120,7 +123,7 @@ function EntryRow({
     <Rail className="pb-[9px]" elevateRule>
       <div className="mx-[-16px] rule-t" />
       <div className="mt-[10.5px] flex items-baseline justify-between gap-4">
-        <h3 className="min-w-0 text-[17px] sm:text-[18px] -mt-[2px] -mb-[1px] font-medium leading-[1.5] text-text-strong-950">
+        <h3 className="min-w-0 text-[18px] -mt-[2px] -mb-[1px] font-medium leading-[1.5] text-text-strong-950">
           <InlineLink
             href={href}
             external
@@ -128,7 +131,14 @@ function EntryRow({
             onMouseLeave={preview.hide}
             className={`${TITLE_LINK} ${preview.raised(id)}`}
           >
-            {org}
+            {mobileOrg ? (
+              <>
+                <span className="sm:hidden">{mobileOrg}</span>
+                <span className="max-sm:hidden">{org}</span>
+              </>
+            ) : (
+              org
+            )}
           </InlineLink>
         </h3>
         <SectionLabel className="text-meta shrink-0">
@@ -137,7 +147,7 @@ function EntryRow({
       </div>
       {/* The title or degree in the years' meta colour, so the row reads
           as the company plus two quieter facts about it. */}
-      <p className="mt-1 text-[17px] sm:text-[18px] leading-[1.5] text-meta">{detail}</p>
+      <p className="mt-1 text-[18px] leading-[1.5] text-meta">{detail}</p>
     </Rail>
   );
 }

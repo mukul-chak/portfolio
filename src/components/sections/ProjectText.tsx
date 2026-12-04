@@ -19,7 +19,7 @@ export default function ProjectText({
 }) {
   return (
     <div>
-      <h3 className="relative text-[17px] sm:text-[18px] font-medium leading-none text-text-strong-950">
+      <h3 className="relative text-[18px] font-medium leading-none text-text-strong-950">
         {/* In the left channel, mirroring the title: its right edge sits
             16px outside the column rule as the title sits 16px inside it
             (mr-8 = the rail's 16px padding + 16px). Absolute with no top,
@@ -32,7 +32,7 @@ export default function ProjectText({
         )}
         {project.title}
       </h3>
-      <SectionLabel className="text-meta mt-1 text-[17px] sm:text-[18px] leading-[1.5]">
+      <SectionLabel className="text-meta mt-1 text-[18px] leading-[1.5]">
         <Tabular>{meta}</Tabular>
       </SectionLabel>
     </div>

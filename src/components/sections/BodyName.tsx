@@ -112,10 +112,10 @@ export default function BodyName() {
       <div className="pt-[84px]">
         <Avatar />
       </div>
-      <h1 ref={ref} className="mt-6 text-[17px] sm:text-[18px] font-medium text-text-strong-950">
+      <h1 ref={ref} className="mt-6 text-[18px] font-medium text-text-strong-950">
         {copy.site.name}
       </h1>
-      <p className="text-[17px] sm:text-[18px] font-normal text-text-sub-600">{copy.site.role}</p>
+      <p className="text-[18px] font-normal text-text-sub-600">{copy.site.role}</p>
     </div>
   );
 }
