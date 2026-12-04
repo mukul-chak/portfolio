@@ -133,7 +133,7 @@ export default function RecentWork() {
               default, and Button.Root centres its own label, so the links
               sat centred in each column rather than flush left. */}
           <div className="-ml-2 grid grid-cols-[max-content_1fr] items-center justify-items-start gap-x-4 gap-y-0 md:flex md:flex-wrap md:gap-x-8">
-            <CopyEmailButton label={copy.site.email} className="h-8 px-2 text-[17px] sm:text-[18px] font-normal" />
+            <CopyEmailButton label={copy.site.email} className="h-8 px-2 text-[18px] font-normal" />
             {/* The email copies rather than navigates, so it's a button, not one of these. */}
             {copy.socials.map((c) => (
               <Button.Root
@@ -142,7 +142,7 @@ export default function RecentWork() {
                 variant="neutral"
                 mode="ghost"
                 size="md"
-                className="h-8 px-2 text-[17px] sm:text-[18px] font-normal"
+                className="h-8 px-2 text-[18px] font-normal"
               >
                 <a href={c.href}>{c.label}</a>
               </Button.Root>

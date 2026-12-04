@@ -40,6 +40,8 @@ export type Role = {
 export type ListEntry = {
   id: OrgKey;
   org: string;
+  /** A shorter name for phones, where the full one would wrap. */
+  mobileOrg?: string;
   href: string;
   /** The line under the org: a degree, or a role and department. */
   detail: string;
@@ -107,6 +109,7 @@ function build() {
     return {
       id,
       org: e.field("Organisation"),
+      mobileOrg: e.optional("Organisation on mobile"),
       href: orgs[id].href,
       detail: e.field("Detail"),
       dates: e.field("Dates"),

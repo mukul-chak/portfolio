@@ -27,7 +27,7 @@ export default function Bio() {
       // md:pr-6: on desktop the lines stop 24px further from the column's
       // right rule (40px of clearance, against the Rail's 16px), so the
       // longest ones don't run up against it.
-      className="relative mt-4 space-y-6 text-[17px] sm:text-[18px] leading-[1.65] text-text-sub-600 md:pr-6"
+      className="relative mt-4 space-y-6 text-[18px] leading-[1.65] text-text-sub-600 md:pr-6"
     >
       <p>
         {copy.bio.paragraph.map((part, i) =>
@@ -98,5 +98,5 @@ export default function Bio() {
 
 /** The CTA line's separator: 16px either side. */
 function Slash({ className = "" }: { className?: string }) {
-  return <span aria-hidden className={`mx-4 ${className}`}>/</span>;
+  return <span aria-hidden className={`mx-4 max-sm:mx-[10px] ${className}`}>/</span>;
 }

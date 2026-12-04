@@ -219,7 +219,7 @@ export default function RuleAccordion({
             whole strip between the two rules is the target, not just the
             text. */}
         <div className="relative mx-auto flex max-w-column items-center justify-between px-4 py-2">
-          <SectionLabel className="text-[18px] leading-6">{title}</SectionLabel>
+          <SectionLabel className="text-[18px] leading-6 max-sm:text-[19px]">{title}</SectionLabel>
           <span
             className={`motion-transform text-text-sub-600 transition-[transform,color] duration-200 ease-[var(--ease-out)] group-hover:text-text-strong-950 ${
               open ? "rotate-180" : ""

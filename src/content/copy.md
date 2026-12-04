@@ -190,6 +190,7 @@ Teaching has been integral to Mukul’s design practice. Over the years, he has 
 
 ## risd
 - Organisation: Rhode Island School of Design
+- Organisation on mobile: RISD
 - Detail: Adjunct Professor · Graphic Design
 - Dates: 2021–2022
 
