@@ -234,7 +234,7 @@ export default function Drawer({
               type="button"
               onClick={closeFromClick}
               aria-label={fill(copy.a11y.closeDrawer, { title })}
-              className="flex h-8 w-8 max-sm:h-9 max-sm:w-9 items-center justify-center rounded-[4px] text-text-soft-400 transition-colors duration-100 ease-out hover:bg-bg-weak-50 hover:text-text-strong-950 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-text-strong-950"
+              className="flex h-8 w-8 max-sm:h-9 max-sm:w-9 items-center justify-center rounded-[4px] text-text-soft-400 transition-colors duration-100 ease-out hover:bg-bg-weak-50 hover:text-text-strong-950"
             >
               <CloseIcon />
             </button>

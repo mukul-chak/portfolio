@@ -38,7 +38,7 @@ export default function RecentWork() {
         aside={
           <Link
             href={GRID_PATH}
-            className="rounded-sm text-[16px] leading-6 text-text-sub-600 transition-colors hover:text-text-strong-950 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-text-strong-950"
+            className="rounded-sm text-[16px] leading-6 text-text-sub-600 transition-colors hover:text-text-strong-950"
           >
             {copy.work.viewAll}
             <span className="hidden md:pointer-fine:inline">

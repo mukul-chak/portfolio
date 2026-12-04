@@ -27,7 +27,7 @@ export default function InlineLink({
       onMouseLeave={onMouseLeave}
       onClick={onClick}
       className={cn(
-        "rounded-sm text-text-sub-600 underline decoration-rule decoration-1 underline-offset-[3px] transition-colors hover:text-text-strong-950 hover:decoration-text-strong-950 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-text-strong-950",
+        "rounded-sm text-text-sub-600 underline decoration-rule decoration-1 underline-offset-[3px] transition-colors hover:text-text-strong-950 hover:decoration-text-strong-950",
         className,
       )}
     >

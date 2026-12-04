@@ -14,7 +14,7 @@ const dotStepperVariants = tv({
       "focus:outline-none",
       // A ring, not AlignUI's fill: the fill matched the active dot, so a
       // focused dot read as a second selected one.
-      "focus-visible:ring-1 focus-visible:ring-stroke-strong-950 focus-visible:ring-offset-2 focus-visible:ring-offset-bg-white-0",
+      "focus-visible:ring-1 focus-visible:ring-focus focus-visible:ring-offset-2 focus-visible:ring-offset-bg-white-0",
     ],
   },
   variants: {
