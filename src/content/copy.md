@@ -173,7 +173,9 @@ Grew from designer to design manager. Promoted to Principal and reporting to Cal
 - Title: Interaction Designer
 - Dates: 2020–2021
 
-Designed for clinicians tracking opioid diversion. I led UX for HealthSight Diversion Management, BD’s cloud analytics product that flags likely diversion across hospital systems, and the workflows clinicians use to triage alerts and see an investigation through.
+Made drug diversion faster to catch. Owned triage, reporting, and escalation for BD’s market-leading diversion analytics, cutting the time to identify problematic practices by 30%.
+
+Fewer false alarms for investigators. New alert metrics and logic, tested with pharmacy and compliance teams at health systems like Kaiser and UC, reduced false flags by 12%.
 
 # Teaching
 - Title: Teaching
