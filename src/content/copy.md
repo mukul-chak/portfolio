@@ -150,7 +150,11 @@ Built the practice from the ground up. I grew design into a team spanning produc
 - Title: Design Director & Advisor
 - Dates: 2022–Present
 
-Grew with the magazine from its early issues. I joined as motion graphics designer for Volume 2, and have led design as director and advisor since Volume 3.
+Grew from motion designer to design director. Joined for Disaster Timeline, and left after leading creative direction for Ceremony Lost, the magazine’s latest issue.
+
+Directed a team and a network of artists. Led a design team of four and worked with 15+ artists across 8 countries, launching the issue publicly in Brooklyn in 2024.
+
+Stewarded the identity. Evolved SAAG’s typography, color, and art direction into a system spanning web, events, merch, and a podcast whose guests have included Zohran Mamdani.
 
 ## fidelity
 - Organisation: Fidelity Labs
