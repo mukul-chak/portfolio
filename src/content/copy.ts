@@ -46,6 +46,19 @@ export type ListEntry = {
   /** The line under the org: a degree, or a role and department. */
   detail: string;
   dates: string;
+  /** On the resume only. */
+  location?: string;
+};
+
+/** A role as the resume prints it. */
+export type ResumeRole = {
+  id: OrgKey;
+  org: string;
+  title: string;
+  dates: string;
+  location: string;
+  href: string;
+  points: string[];
 };
 
 export type Project = {
@@ -113,6 +126,7 @@ function build() {
       href: orgs[id].href,
       detail: e.field("Detail"),
       dates: e.field("Dates"),
+      location: e.optional("Location"),
     };
   };
 
@@ -149,6 +163,29 @@ function build() {
 
   const eduNode = root.child("Education");
   const education = { title: eduNode.field("Title"), entries: eduNode.children().map(listEntry) };
+
+  const resumeNode = root.child("Resume");
+  const resume = {
+    role: resumeNode.field("Role"),
+    portfolio: resumeNode.field("Portfolio"),
+    email: resumeNode.field("Email"),
+    roles: root
+      .child("Resume experience")
+      .children()
+      .map((r): ResumeRole => {
+        const id = orgKey(r.node.name.split(" ")[0], r.node.path);
+        return {
+          id,
+          org: r.field("Organisation"),
+          title: r.field("Title"),
+          dates: r.field("Dates"),
+          location: r.field("Location"),
+          href: orgs[id].href,
+          points: r.paragraphs(),
+        };
+      }),
+    teaching: root.child("Resume teaching").children().map(listEntry),
+  };
 
   const contactNode = root.child("Contact");
   const contact = { title: contactNode.field("Title"), copyHint: contactNode.field("Copy hint") };
@@ -222,6 +259,7 @@ function build() {
     experience,
     teaching,
     education,
+    resume,
     contact,
     socials,
     footer,

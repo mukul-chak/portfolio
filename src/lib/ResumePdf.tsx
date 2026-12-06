@@ -2,7 +2,7 @@ import path from "node:path";
 import { Document, Font, Link, Page, StyleSheet, Text, View } from "@react-pdf/renderer";
 import { copy, fill } from "@/content/copy";
 
-const { site, experience, education, teaching, orgs } = copy;
+const { site, experience, education, teaching, resume } = copy;
 
 const FONTS = path.join(process.cwd(), "public/fonts");
 
@@ -30,18 +30,16 @@ const C = {
 };
 
 // The page's type, scaled 18px → 10pt: body, titles and designations share
-// one size as on the site; dates in Monument at the eyebrow's 16/18 ratio,
-// captions at the preview caption's 14/18.
+// one size as on the site; dates in Monument at the eyebrow's 16/18 ratio.
 const BODY = 10;
 const LEADING = 13.5;
 const DATE = 9;
-const CAPTION = 8;
 
 // Letter, 0.75in side margins. The date column is a quarter of the measure,
 // echoing the site's channel (310 of the frame's 1240).
 const MARGIN = 54;
 // Top and bottom tighter than the sides (0.44in vs 0.75in), so the full
-// history — four roles, Education and Teaching — holds one sheet.
+// history — every role, Education and Teaching — holds one sheet.
 const MARGIN_Y = 32;
 
 // Line heights in absolute points. A unitless lineHeight in react-pdf
@@ -64,7 +62,6 @@ const s = StyleSheet.create({
   text: { lineHeight: pt(LEADING) },
   date: { fontFamily: "Monument", fontSize: DATE, lineHeight: pt(LEADING) },
   org: { fontWeight: 500, color: C.strong, textDecoration: "none", lineHeight: pt(LEADING) },
-  caption: { fontFamily: "Monument", fontSize: CAPTION, color: C.soft, lineHeight: pt(12), marginTop: 2 },
   label: { fontFamily: "Monument", fontSize: DATE, lineHeight: pt(LEADING), marginBottom: 4 },
   points: { marginTop: 5 },
   columns: { flexDirection: "row", gap: COLUMN_GAP },
@@ -79,17 +76,17 @@ const s = StyleSheet.create({
 
 function Entry({
   dates,
+  location,
   org,
   href,
   subtitle,
-  caption,
   children,
 }: {
   dates: string;
+  location: string;
   org: string;
   href: string;
   subtitle: string;
-  caption: string;
   children?: React.ReactNode;
 }) {
   // Date and org start level; DATE_BASELINE_SHIFT drops the date onto the
@@ -98,6 +95,7 @@ function Entry({
     <View style={s.row} wrap={false}>
       <View style={s.dateCol}>
         <Text style={[s.date, { marginTop: DATE_BASELINE_SHIFT }]}>{dates}</Text>
+        <Text style={s.date}>{location}</Text>
       </View>
       <View style={s.mainCol}>
         {/* Org and title share a line, to hold the page to one sheet. */}
@@ -108,7 +106,6 @@ function Entry({
           {"  ·  "}
           {subtitle}
         </Text>
-        <Text style={s.caption}>{caption}</Text>
         {children}
       </View>
     </View>
@@ -135,33 +132,29 @@ export default function ResumePdf() {
         <View style={s.header}>
           <View>
             <Text style={s.name}>{site.name}</Text>
-            <Text style={s.text}>{site.role}</Text>
+            <Text style={s.text}>{resume.role}</Text>
           </View>
           <View style={{ marginTop: DATE_BASELINE_SHIFT }}>
-            <Link src={`mailto:${site.email}`} style={[s.contact, { color: C.sub, textDecoration: "none" }]}>
-              {site.email}
-            </Link>
-            <Text style={s.contact}>{site.location}</Text>
+            {[
+              [resume.portfolio, `https://${resume.portfolio}`],
+              [resume.email, `mailto:${resume.email}`],
+            ].map(([label, href]) => (
+              <Link key={href} src={href} style={[s.contact, { color: C.sub, textDecoration: "none" }]}>
+                {label}
+              </Link>
+            ))}
           </View>
         </View>
 
-        <View style={s.rule} />
-        <View style={s.row}>
-          <View style={s.dateCol} />
-          <View style={s.mainCol}>
-            <Text style={s.text}>{experience.summary}</Text>
-          </View>
-        </View>
-
-        {experience.roles.map((role) => (
-          <View key={role.id}>
+        {resume.roles.map((role) => (
+          <View key={`${role.org}-${role.title}`}>
             <View style={s.rule} />
             <Entry
               dates={role.dates}
+              location={role.location}
               org={role.org}
               href={role.href}
               subtitle={role.title}
-              caption={orgs[role.id].preview}
             >
               <View style={s.points}>
                 {role.points.map((point) => (
@@ -176,12 +169,11 @@ export default function ResumePdf() {
         ))}
 
         {/* Education and Teaching side by side across the full measure, so
-            the page holds one sheet: each entry is its date, the linked org
-            and one detail line, without the caption the roles carry. Two
-            lines each: org with its dates, then the detail. */}
+            the page holds one sheet. Three lines each: org with its dates,
+            the detail, then the location. */}
         <View style={s.rule} />
         <View style={s.columns}>
-          {[education, teaching].map(({ title, entries }) => (
+          {[education, { title: teaching.title, entries: resume.teaching }].map(({ title, entries }) => (
             <View key={title} style={s.column}>
               <Text style={s.label}>{title}</Text>
               {entries.map((entry, i) => (
@@ -194,6 +186,7 @@ export default function ResumePdf() {
                     <Text style={[s.date, { marginTop: DATE_BASELINE_SHIFT }]}>{entry.dates}</Text>
                   </View>
                   <Text style={s.text}>{entry.detail}</Text>
+                  <Text style={s.date}>{entry.location}</Text>
                 </View>
               ))}
             </View>
