@@ -112,19 +112,19 @@ Mukul is a product designer with a natural bent towards craft and systems. Over 
 - Resume document title: {name} — Resume
 - Ongoing on site: Now
 
-<!-- The summary opens the section on the site and the resume. -->
+<!-- The summary opens the section on the site. -->
 
 His experience is defined by three themes: accruing influence through execution, unifying product and brand systems, and building teams centered on an ethos of craft and ownership.
 
 <!--
 Each role's heading is its organisation's key in Organisations, which
 supplies the link and hover note.
-- Organisation and Title are what the resume (PDF and Markdown) prints.
-- "on site" variants, where present, replace them on the page only.
+- The resume (PDF and Markdown) prints its own roles, from Resume
+  experience below, not these.
+- "on site" variants, where present, replace Organisation and Title.
 - Dates: write "Present" for an ongoing role; the page shows the
   "Ongoing on site" word above instead.
-- Paragraphs are the role's points, shown in the hover panel and on the
-  resume. Open each with a short lead sentence: the panel sets it in
+- Paragraphs are the role's points, shown in the hover panel. Open each with a short lead sentence: the panel sets it in
   medium weight. Keep to four at most.
 
 Sourcing (Oct 2026): Ascend's title and points, Fidelity's dates
@@ -148,7 +148,7 @@ Built the practice from the ground up. I grew design into a team spanning produc
 - Organisation: SAAG
 - Organisation on site: South Asian Avant-Garde (SAAG)
 - Title: Design Director & Advisor
-- Dates: 2022–Present
+- Dates: 2022–2025
 
 Grew from motion designer to design director. Joined for Disaster Timeline, and left after leading creative direction for Ceremony Lost, the magazine’s latest issue.
 
@@ -158,8 +158,7 @@ Stewarded the identity. Evolved SAAG’s typography, color, and art direction in
 
 ## fidelity
 - Organisation: Fidelity Labs
-- Title: Senior, then Principal Product Designer
-- Title on site: Principal Product Designer
+- Title: Principal Product Designer
 - Dates: 2021–2024
 
 Took Mosaic from research to launch. Led design of a personal finance product for independent workers, which moved into Fidelity’s Personal Investing unit and reached 30,000+ users.
@@ -208,11 +207,96 @@ Teaching has been integral to Mukul’s design practice. Over the years, he has 
 - Organisation: Rhode Island School of Design
 - Detail: MFA, Graphic Design
 - Dates: 2017–2020
+- Location: Providence, RI
 
 ## rvce
-- Organisation: R.V. College of Engineering, Bangalore
-- Detail: B.Arch
+- Organisation: R.V. College of Architecture
+- Detail: Bachelor of Architecture
 - Dates: 2011–2016
+- Location: Bangalore, India
+
+# Resume
+<!--
+The downloadable resume (PDF and Markdown) only; the page never reads
+these. Experience and Teaching on the page keep their own copy above.
+-->
+- Role: Product and Brand Designer
+- Portfolio: mukul.work
+- Email: info@mukul.work
+
+# Resume experience
+<!--
+Roles as the resume prints them, newest first. A heading's first word is
+its Organisations key, which supplies the link; anything after it keeps
+two roles at one organisation apart. Each paragraph is one bullet.
+-->
+
+## ascend
+- Organisation: Ascend
+- Title: Head of Design
+- Dates: 2024–Present
+- Location: San Francisco, CA
+
+First design hire, reporting to the CEO. Lead design across five product lines, the rebrand, and the website redesign.
+
+Designed Direct Bill Automation, Payables, and Cash Application from first sketch to launch. They’re now Ascend’s main acquisition drivers.
+
+Put the design system into code and built AI tooling to audit UX and copy, cutting complex builds from weeks to one or two.
+
+Built a team of three across product and brand, and helped shape Ascend’s first company-wide leveling.
+
+## fidelity principal
+- Organisation: Fidelity Labs
+- Title: Principal Product Designer
+- Dates: 2022–Apr 2024
+- Location: Boston, MA
+
+Led design of Calico, a data integration layer connecting financial institutions to their users’ crypto across exchanges, self-custody wallets, and DeFi. Promoted to Principal; reported to the CEO.
+
+Designed the developer experience: connection flow and integrations hub.
+
+Ran research and pilots with Fidelity Institutional and eMoney, built the UI system, and managed one designer.
+
+## fidelity senior
+- Organisation: Fidelity Labs
+- Title: Senior Product Designer
+- Dates: Feb 2021–2022
+- Location: Boston, MA
+
+Led design, and two designers, for Mosaic, personal finance for independent workers.
+
+Mosaic moved into Fidelity’s Personal Investing business and reached 30,000+ users.
+
+## bd
+- Organisation: Becton Dickinson (BD)
+- Title: Interaction Designer
+- Dates: Jun 2020–Feb 2021
+- Location: Remote
+
+Owned triage, reporting, and escalation for HealthSight Diversion Management, drug diversion analytics with 30%+ market share, used by Kaiser Permanente, UC Health, and Ascension.
+
+Cut the time to identify problematic medication handling by 30%. New alert logic, built with the team, reduced false flags by 12%.
+
+# Resume teaching
+<!-- As the resume prints it, in this order. Headings are Organisations keys. -->
+
+## risd
+- Organisation: RISD
+- Detail: Adjunct Professor · Graphic Design
+- Dates: 2021–2022
+- Location: Providence, RI
+
+## bu
+- Organisation: BU College of Fine Arts
+- Detail: Guest Critic · Graphic Design
+- Dates: 2021–2024
+- Location: Boston, MA
+
+## massart
+- Organisation: MassArt
+- Detail: Guest Lecturer · Communication Design
+- Dates: 2021–2024
+- Location: Boston, MA
 
 # Contact
 - Title: Contact
@@ -271,7 +355,7 @@ A site line shows under the preview.
 - Preview: One of the oldest art and design schools in the US, in Providence.
 
 ## rvce
-- Link: https://rvce.edu.in
+- Link: https://rvca.edu.in/
 - Preview: An engineering and architecture college in Bangalore, India.
 
 # Contact form
